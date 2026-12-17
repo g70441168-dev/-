@@ -6,7 +6,7 @@ workflows:
       flutter: stable
     scripts:
       - name: Create Android project files
-        script: flutter create .
+        script: flutter create --project-name almuslim_app.
       - name: Get packages
         script: flutter pub get
       - name: Build APK
